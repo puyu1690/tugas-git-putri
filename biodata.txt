@@ -1,0 +1,5 @@
+nama:putri ayu ramadhani
+umur:19 tahun
+tempat/tanggal lahir:kebumen 7 oktober 2006
+prodi:sistem informasi
+universitas:universitas alghifari
